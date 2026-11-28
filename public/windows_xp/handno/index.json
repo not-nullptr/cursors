@@ -1,0 +1,64 @@
+{
+ "name": "handno",
+ "group": "windows_xp",
+ "source": "handno.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    16,
+    29
+   ],
+   "invert": false,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0472
+   },
+   "bbox": [
+    4,
+    3,
+    20,
+    28
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-4bpp",
+   "frames": 5,
+   "delays": [
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "webp": "animated/32x32-4bpp/anim.webp",
+   "apng": "animated/32x32-4bpp/anim.png",
+   "gif": "animated/32x32-4bpp/anim.gif",
+   "framesDir": "animated/32x32-4bpp/frames",
+   "bbox": [
+    4,
+    1,
+    24,
+    30
+   ],
+   "framesZip": "animated/32x32-4bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0472
+  }
+ ]
+}

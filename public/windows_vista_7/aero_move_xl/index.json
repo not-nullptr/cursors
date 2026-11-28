@@ -1,0 +1,46 @@
+{
+ "name": "aero_move_xl",
+ "group": "windows_vista_7",
+ "source": "aero_move_xl.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-32bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 32,
+   "hotspot": [
+    20,
+    20
+   ],
+   "invert": false,
+   "png": "png/48x48-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    43,
+    43
+   ]
+  },
+  {
+   "key": "32x32-32bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 32,
+   "hotspot": [
+    13,
+    13
+   ],
+   "invert": false,
+   "png": "png/32x32-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    27,
+    27
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

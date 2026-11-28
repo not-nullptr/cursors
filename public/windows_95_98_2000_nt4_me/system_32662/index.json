@@ -1,0 +1,41 @@
+{
+ "name": "system_32662",
+ "group": "windows_95_98_2000_nt4_me",
+ "source": "system_32662.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    15
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "svg": "svg/32x32-1bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0622
+   },
+   "bbox": [
+    13,
+    13,
+    13,
+    13
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": [
+  {
+   "variant": "32x32-1bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0622
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "name": "aero_busy_l",
+ "group": "windows_vista_7",
+ "source": "aero_busy_l.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "48x48-32bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 32,
+   "hotspot": [
+    24,
+    24
+   ],
+   "invert": false,
+   "png": "png/48x48-32bpp.png",
+   "bbox": [
+    7,
+    7,
+    34,
+    34
+   ]
+  },
+  {
+   "key": "32x32-32bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 32,
+   "hotspot": [
+    15,
+    15
+   ],
+   "invert": false,
+   "png": "png/32x32-32bpp.png",
+   "bbox": [
+    3,
+    3,
+    25,
+    25
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "48x48-32bpp",
+   "frames": 18,
+   "delays": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "webp": "animated/48x48-32bpp/anim.webp",
+   "apng": "animated/48x48-32bpp/anim.png",
+   "gif": "animated/48x48-32bpp/anim.gif",
+   "framesDir": "animated/48x48-32bpp/frames",
+   "bbox": [
+    7,
+    7,
+    34,
+    34
+   ],
+   "framesZip": "animated/48x48-32bpp/frames.zip"
+  },
+  {
+   "key": "32x32-32bpp",
+   "frames": 18,
+   "delays": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "webp": "animated/32x32-32bpp/anim.webp",
+   "apng": "animated/32x32-32bpp/anim.png",
+   "gif": "animated/32x32-32bpp/anim.gif",
+   "framesDir": "animated/32x32-32bpp/frames",
+   "bbox": [
+    3,
+    3,
+    25,
+    25
+   ],
+   "framesZip": "animated/32x32-32bpp/frames.zip"
+  }
+ ],
+ "svgScores": []
+}

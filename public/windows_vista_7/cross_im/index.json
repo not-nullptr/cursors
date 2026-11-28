@@ -1,0 +1,46 @@
+{
+ "name": "cross_im",
+ "group": "windows_vista_7",
+ "source": "cross_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    16
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    5,
+    6,
+    21,
+    21
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    23,
+    23
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    8,
+    8,
+    32,
+    32
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

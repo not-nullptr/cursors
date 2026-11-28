@@ -1,0 +1,41 @@
+{
+ "name": "wait_il",
+ "group": "windows_xp",
+ "source": "wait_il.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    0,
+    1
+   ],
+   "invert": true,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0651
+   },
+   "bbox": [
+    0,
+    1,
+    31,
+    30
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0651
+  }
+ ]
+}

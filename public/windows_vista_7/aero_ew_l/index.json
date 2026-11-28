@@ -1,0 +1,46 @@
+{
+ "name": "aero_ew_l",
+ "group": "windows_vista_7",
+ "source": "aero_ew_l.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-32bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 32,
+   "hotspot": [
+    17,
+    7
+   ],
+   "invert": false,
+   "png": "png/48x48-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    36,
+    16
+   ]
+  },
+  {
+   "key": "32x32-32bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 32,
+   "hotspot": [
+    11,
+    4
+   ],
+   "invert": false,
+   "png": "png/32x32-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    24,
+    10
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

@@ -1,0 +1,79 @@
+{
+ "name": "counter",
+ "group": "windows_xp",
+ "source": "counter.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    0,
+    0
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "svg": "svg/32x32-1bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0641
+   },
+   "bbox": [
+    0,
+    0,
+    29,
+    27
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-1bpp",
+   "frames": 20,
+   "delays": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "webp": "animated/32x32-1bpp/anim.webp",
+   "apng": "animated/32x32-1bpp/anim.png",
+   "gif": "animated/32x32-1bpp/anim.gif",
+   "framesDir": "animated/32x32-1bpp/frames",
+   "bbox": [
+    0,
+    0,
+    29,
+    27
+   ],
+   "framesZip": "animated/32x32-1bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-1bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0641
+  }
+ ]
+}

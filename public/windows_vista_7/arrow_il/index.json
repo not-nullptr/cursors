@@ -1,0 +1,46 @@
+{
+ "name": "arrow_il",
+ "group": "windows_vista_7",
+ "source": "arrow_il.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    0,
+    1
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    0,
+    1,
+    18,
+    30
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    0,
+    1
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    0,
+    1,
+    29,
+    45
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

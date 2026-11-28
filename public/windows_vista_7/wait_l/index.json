@@ -1,0 +1,46 @@
+{
+ "name": "wait_l",
+ "group": "windows_vista_7",
+ "source": "wait_l.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    0,
+    1
+   ],
+   "invert": false,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    0,
+    1,
+    47,
+    45
+   ]
+  },
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    0,
+    1
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    0,
+    1,
+    31,
+    30
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

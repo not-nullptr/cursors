@@ -1,0 +1,41 @@
+{
+ "name": "hibeam",
+ "group": "windows_xp",
+ "source": "hibeam.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    5,
+    9
+   ],
+   "invert": true,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0498
+   },
+   "bbox": [
+    2,
+    1,
+    30,
+    27
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0498
+  }
+ ]
+}

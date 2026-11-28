@@ -1,0 +1,170 @@
+{
+ "name": "aero_working_xl",
+ "group": "windows_8_10_11",
+ "source": "aero_working_xl.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "64x64-32bpp",
+   "w": 64,
+   "h": 64,
+   "bpp": 32,
+   "hotspot": [
+    0,
+    4
+   ],
+   "invert": false,
+   "png": "png/64x64-32bpp.png",
+   "bbox": [
+    0,
+    1,
+    54,
+    63
+   ]
+  },
+  {
+   "key": "48x48-32bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 32,
+   "hotspot": [
+    0,
+    4
+   ],
+   "invert": false,
+   "png": "png/48x48-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    41,
+    47
+   ]
+  },
+  {
+   "key": "32x32-32bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 32,
+   "hotspot": [
+    0,
+    2
+   ],
+   "invert": false,
+   "png": "png/32x32-32bpp.png",
+   "bbox": [
+    0,
+    0,
+    29,
+    32
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "64x64-32bpp",
+   "frames": 18,
+   "delays": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "webp": "animated/64x64-32bpp/anim.webp",
+   "apng": "animated/64x64-32bpp/anim.png",
+   "gif": "animated/64x64-32bpp/anim.gif",
+   "framesDir": "animated/64x64-32bpp/frames",
+   "bbox": [
+    0,
+    1,
+    54,
+    63
+   ],
+   "framesZip": "animated/64x64-32bpp/frames.zip"
+  },
+  {
+   "key": "48x48-32bpp",
+   "frames": 18,
+   "delays": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "webp": "animated/48x48-32bpp/anim.webp",
+   "apng": "animated/48x48-32bpp/anim.png",
+   "gif": "animated/48x48-32bpp/anim.gif",
+   "framesDir": "animated/48x48-32bpp/frames",
+   "bbox": [
+    0,
+    0,
+    41,
+    47
+   ],
+   "framesZip": "animated/48x48-32bpp/frames.zip"
+  },
+  {
+   "key": "32x32-32bpp",
+   "frames": 18,
+   "delays": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "webp": "animated/32x32-32bpp/anim.webp",
+   "apng": "animated/32x32-32bpp/anim.png",
+   "gif": "animated/32x32-32bpp/anim.gif",
+   "framesDir": "animated/32x32-32bpp/frames",
+   "bbox": [
+    0,
+    0,
+    29,
+    32
+   ],
+   "framesZip": "animated/32x32-32bpp/frames.zip"
+  }
+ ],
+ "svgScores": []
+}

@@ -1,0 +1,100 @@
+{
+ "name": "up_im",
+ "group": "windows_8_10_11",
+ "source": "up_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "128x128-1bpp",
+   "w": 128,
+   "h": 128,
+   "bpp": 1,
+   "hotspot": [
+    62,
+    24
+   ],
+   "invert": true,
+   "png": "png/128x128-1bpp.png",
+   "bbox": [
+    39,
+    24,
+    47,
+    79
+   ]
+  },
+  {
+   "key": "96x96-1bpp",
+   "w": 96,
+   "h": 96,
+   "bpp": 1,
+   "hotspot": [
+    46,
+    18
+   ],
+   "invert": true,
+   "png": "png/96x96-1bpp.png",
+   "bbox": [
+    30,
+    18,
+    34,
+    60
+   ]
+  },
+  {
+   "key": "64x64-1bpp",
+   "w": 64,
+   "h": 64,
+   "bpp": 1,
+   "hotspot": [
+    31,
+    12
+   ],
+   "invert": true,
+   "png": "png/64x64-1bpp.png",
+   "bbox": [
+    20,
+    12,
+    23,
+    40
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    23,
+    9
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    15,
+    9,
+    17,
+    30
+   ]
+  },
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    6
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    10,
+    6,
+    11,
+    22
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

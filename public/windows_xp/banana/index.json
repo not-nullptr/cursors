@@ -1,0 +1,74 @@
+{
+ "name": "banana",
+ "group": "windows_xp",
+ "source": "banana.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0396
+   },
+   "bbox": [
+    11,
+    2,
+    13,
+    27
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-4bpp",
+   "frames": 15,
+   "delays": [
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    30,
+    20,
+    20,
+    50
+   ],
+   "webp": "animated/32x32-4bpp/anim.webp",
+   "apng": "animated/32x32-4bpp/anim.png",
+   "gif": "animated/32x32-4bpp/anim.gif",
+   "framesDir": "animated/32x32-4bpp/frames",
+   "bbox": [
+    1,
+    2,
+    26,
+    27
+   ],
+   "framesZip": "animated/32x32-4bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0396
+  }
+ ]
+}

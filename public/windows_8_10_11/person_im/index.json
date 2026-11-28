@@ -1,0 +1,100 @@
+{
+ "name": "person_im",
+ "group": "windows_8_10_11",
+ "source": "person_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    8,
+    0
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    32,
+    32
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    12,
+    0
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    48,
+    48
+   ]
+  },
+  {
+   "key": "64x64-1bpp",
+   "w": 64,
+   "h": 64,
+   "bpp": 1,
+   "hotspot": [
+    17,
+    0
+   ],
+   "invert": true,
+   "png": "png/64x64-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    64,
+    64
+   ]
+  },
+  {
+   "key": "96x96-1bpp",
+   "w": 96,
+   "h": 96,
+   "bpp": 1,
+   "hotspot": [
+    27,
+    0
+   ],
+   "invert": true,
+   "png": "png/96x96-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    96,
+    95
+   ]
+  },
+  {
+   "key": "128x128-1bpp",
+   "w": 128,
+   "h": 128,
+   "bpp": 1,
+   "hotspot": [
+    35,
+    0
+   ],
+   "invert": true,
+   "png": "png/128x128-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    128,
+    127
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

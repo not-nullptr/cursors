@@ -1,0 +1,68 @@
+{
+ "name": "coin",
+ "group": "windows_xp",
+ "source": "coin.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0676
+   },
+   "bbox": [
+    8,
+    9,
+    16,
+    16
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-4bpp",
+   "frames": 9,
+   "delays": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "webp": "animated/32x32-4bpp/anim.webp",
+   "apng": "animated/32x32-4bpp/anim.png",
+   "gif": "animated/32x32-4bpp/anim.gif",
+   "framesDir": "animated/32x32-4bpp/frames",
+   "bbox": [
+    8,
+    9,
+    16,
+    16
+   ],
+   "framesZip": "animated/32x32-4bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0676
+  }
+ ]
+}

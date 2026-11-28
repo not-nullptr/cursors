@@ -1,0 +1,70 @@
+{
+ "name": "barber",
+ "group": "windows_xp",
+ "source": "barber.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0376
+   },
+   "bbox": [
+    10,
+    5,
+    13,
+    22
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-4bpp",
+   "frames": 11,
+   "delays": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "webp": "animated/32x32-4bpp/anim.webp",
+   "apng": "animated/32x32-4bpp/anim.png",
+   "gif": "animated/32x32-4bpp/anim.gif",
+   "framesDir": "animated/32x32-4bpp/frames",
+   "bbox": [
+    10,
+    5,
+    13,
+    22
+   ],
+   "framesZip": "animated/32x32-4bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0376
+  }
+ ]
+}

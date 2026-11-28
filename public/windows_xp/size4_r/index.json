@@ -1,0 +1,41 @@
+{
+ "name": "size4_r",
+ "group": "windows_xp",
+ "source": "size4_r.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "svg": "svg/32x32-1bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0825
+   },
+   "bbox": [
+    11,
+    7,
+    9,
+    20
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": [
+  {
+   "variant": "32x32-1bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0825
+  }
+ ]
+}

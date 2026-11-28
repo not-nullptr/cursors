@@ -1,0 +1,46 @@
+{
+ "name": "busy_r",
+ "group": "windows_vista_7",
+ "source": "busy_r.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    24,
+    23
+   ],
+   "invert": false,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    13,
+    8,
+    21,
+    32
+   ]
+  },
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    10,
+    6,
+    13,
+    22
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

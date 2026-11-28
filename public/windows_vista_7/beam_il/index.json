@@ -1,0 +1,46 @@
+{
+ "name": "beam_il",
+ "group": "windows_vista_7",
+ "source": "beam_il.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    15
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    10,
+    3,
+    10,
+    26
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    23,
+    22
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    15,
+    3,
+    18,
+    41
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

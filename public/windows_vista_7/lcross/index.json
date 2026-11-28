@@ -1,0 +1,46 @@
+{
+ "name": "lcross",
+ "group": "windows_vista_7",
+ "source": "lcross.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    4,
+    4,
+    24,
+    24
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    22,
+    24
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    5,
+    5,
+    38,
+    38
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

@@ -1,0 +1,46 @@
+{
+ "name": "cross_r",
+ "group": "windows_vista_7",
+ "source": "cross_r.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    22,
+    23
+   ],
+   "invert": false,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    11,
+    11,
+    25,
+    25
+   ]
+  },
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    16
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    6,
+    7,
+    19,
+    19
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

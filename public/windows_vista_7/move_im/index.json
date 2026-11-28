@@ -1,0 +1,46 @@
+{
+ "name": "move_im",
+ "group": "windows_vista_7",
+ "source": "move_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    4,
+    4,
+    25,
+    25
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    23,
+    24
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    6,
+    6,
+    35,
+    35
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

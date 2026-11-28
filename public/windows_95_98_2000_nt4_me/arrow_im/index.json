@@ -1,0 +1,41 @@
+{
+ "name": "arrow_im",
+ "group": "windows_95_98_2000_nt4_me",
+ "source": "arrow_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-4bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 4,
+   "hotspot": [
+    0,
+    4
+   ],
+   "invert": true,
+   "png": "png/32x32-4bpp.png",
+   "svg": "svg/32x32-4bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0555
+   },
+   "bbox": [
+    0,
+    4,
+    15,
+    25
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": [
+  {
+   "variant": "32x32-4bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0555
+  }
+ ]
+}

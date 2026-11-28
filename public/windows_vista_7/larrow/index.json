@@ -1,0 +1,46 @@
+{
+ "name": "larrow",
+ "group": "windows_vista_7",
+ "source": "larrow.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    2,
+    2
+   ],
+   "invert": false,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    30,
+    47
+   ]
+  },
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    1,
+    1
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    0,
+    0,
+    19,
+    31
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

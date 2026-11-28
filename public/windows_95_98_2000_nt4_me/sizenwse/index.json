@@ -1,0 +1,61 @@
+{
+ "name": "sizenwse",
+ "group": "windows_95_98_2000_nt4_me",
+ "source": "sizenwse.ani",
+ "animated": true,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    7,
+    6
+   ],
+   "invert": false,
+   "png": "png/32x32-1bpp.png",
+   "svg": "svg/32x32-1bpp.svg",
+   "svgScore": {
+    "ok": true,
+    "alpha_iou": 1.0,
+    "color_err": 0.0706
+   },
+   "bbox": [
+    2,
+    1,
+    12,
+    12
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "key": "32x32-1bpp",
+   "frames": 2,
+   "delays": [
+    10,
+    10
+   ],
+   "webp": "animated/32x32-1bpp/anim.webp",
+   "apng": "animated/32x32-1bpp/anim.png",
+   "gif": "animated/32x32-1bpp/anim.gif",
+   "framesDir": "animated/32x32-1bpp/frames",
+   "bbox": [
+    1,
+    0,
+    14,
+    14
+   ],
+   "framesZip": "animated/32x32-1bpp/frames.zip"
+  }
+ ],
+ "svgScores": [
+  {
+   "variant": "32x32-1bpp",
+   "ok": true,
+   "alpha_iou": 1.0,
+   "color_err": 0.0706
+  }
+ ]
+}

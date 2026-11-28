@@ -1,0 +1,46 @@
+{
+ "name": "size2_i",
+ "group": "windows_vista_7",
+ "source": "size2_i.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    16,
+    16
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    9,
+    9,
+    15,
+    15
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    22,
+    22
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    14,
+    14,
+    19,
+    19
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}

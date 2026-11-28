@@ -1,0 +1,46 @@
+{
+ "name": "up_im",
+ "group": "windows_vista_7",
+ "source": "up_im.cur",
+ "animated": false,
+ "variants": [
+  {
+   "key": "32x32-1bpp",
+   "w": 32,
+   "h": 32,
+   "bpp": 1,
+   "hotspot": [
+    15,
+    6
+   ],
+   "invert": true,
+   "png": "png/32x32-1bpp.png",
+   "bbox": [
+    10,
+    6,
+    11,
+    22
+   ]
+  },
+  {
+   "key": "48x48-1bpp",
+   "w": 48,
+   "h": 48,
+   "bpp": 1,
+   "hotspot": [
+    23,
+    8
+   ],
+   "invert": true,
+   "png": "png/48x48-1bpp.png",
+   "bbox": [
+    15,
+    9,
+    17,
+    30
+   ]
+  }
+ ],
+ "animations": [],
+ "svgScores": []
+}
