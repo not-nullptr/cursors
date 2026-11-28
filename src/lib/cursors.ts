@@ -192,5 +192,5 @@ export function previewUrl(cursor: Cursor, variant: Variant, format: Format, gro
 
 /** Animated sources must not be pixelated; PNG/SVG pixel art should be. */
 export function isRasterPixelArt(format: Format): boolean {
-  return format === "png" || format === "frames";
+  return format !== "svg";
 }

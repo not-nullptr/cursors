@@ -38,7 +38,7 @@ export function CursorTile({
             height={variant.h}
             bbox={anim?.bbox ?? variant.bbox}
             fit={56}
-            pixelated={!anim}
+            pixelated
           />
           {cursor.animated && (
             <span className="absolute left-2 top-2 rounded-[4px] bg-background/70 px-1.5 py-0.5 text-[10px] leading-none text-muted-foreground">
